@@ -20,6 +20,13 @@ export default defineNuxtConfig({
     head: {
       charset: "utf-8",
       viewport: "width=device-width, initial-scale=1",
+      script: [
+        {
+          src: "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9752068047536068",
+          async: true,
+          crossorigin: "anonymous",
+        },
+      ],
       title: "Triforce of the Gods | The Codex",
       link: [
         { rel: "icon", type: "image/gif", href: "/triforce.gif" }
